@@ -1,0 +1,144 @@
+atomtypes:
+Fe 
+exchangeorder:Fe:
+2
+mass:Fe:
+55.845000
+fingerprintsperelement:Fe:
+4
+fingerprints:Fe_Fe:
+radialscreened_0
+fingerprints:Fe_Fe:
+radialscreened_1
+fingerprints:Fe_Fe:
+pairscreened_0
+fingerprints:Fe_Fe_Fe:
+bondscreened_0
+fingerprintconstants:Fe_Fe:radialscreened_0:re:
+2.451892
+fingerprintconstants:Fe_Fe:radialscreened_0:rc:
+6.000000
+fingerprintconstants:Fe_Fe:radialscreened_0:alpha:
+5.132448 5.132448 5.132448 5.132448 5.132448 
+fingerprintconstants:Fe_Fe:radialscreened_0:dr:
+2.000000
+fingerprintconstants:Fe_Fe:radialscreened_0:o:
+0
+fingerprintconstants:Fe_Fe:radialscreened_0:n:
+1
+fingerprintconstants:Fe_Fe:radialscreened_1:re:
+2.451892
+fingerprintconstants:Fe_Fe:radialscreened_1:rc:
+6.000000
+fingerprintconstants:Fe_Fe:radialscreened_1:alpha:
+5.132448 5.132448 5.132448 5.132448 5.132448 
+fingerprintconstants:Fe_Fe:radialscreened_1:dr:
+2.000000
+fingerprintconstants:Fe_Fe:radialscreened_1:o:
+0
+fingerprintconstants:Fe_Fe:radialscreened_1:n:
+1
+fingerprintconstants:Fe_Fe:radialscreened_1:ex:
+1
+fingerprintconstants:Fe_Fe_Fe:bondscreened_0:re:
+2.451892
+fingerprintconstants:Fe_Fe_Fe:bondscreened_0:rc:
+6.000000
+fingerprintconstants:Fe_Fe_Fe:bondscreened_0:alphak:
+2.000000 4.000000
+fingerprintconstants:Fe_Fe_Fe:bondscreened_0:dr:
+2.000000
+fingerprintconstants:Fe_Fe_Fe:bondscreened_0:k:
+2
+fingerprintconstants:Fe_Fe_Fe:bondscreened_0:m:
+2
+fingerprintconstants:Fe_Fe:pairscreened_0:re:
+2.451892
+fingerprintconstants:Fe_Fe:pairscreened_0:rc:
+6.000000
+fingerprintconstants:Fe_Fe:pairscreened_0:alpha:
+5.132448 5.132448 5.132448 5.132448 5.132448 
+fingerprintconstants:Fe_Fe:pairscreened_0:dr:
+2.000000
+fingerprintconstants:Fe_Fe:pairscreened_0:o:
+0
+fingerprintconstants:Fe_Fe:pairscreened_0:n:
+1
+fingerprintconstants:Fe_Fe:pairscreened_0:ex:
+1
+screening:Fe_Fe_Fe:Cmax:
+2.800000
+screening:Fe_Fe_Fe:Cmin:
+2.490000
+networklayers:Fe:
+3
+layersize:Fe:0:
+6
+layersize:Fe:1:
+2
+layersize:Fe:2:
+1
+exnetworklayers:Fe:0:
+3
+exlayersize:Fe:0:0:
+4
+exlayersize:Fe:0:1:
+2
+exlayersize:Fe:0:2:
+1
+exnetworklayers:Fe:1:
+3
+exlayersize:Fe:1:0:
+4
+exlayersize:Fe:1:1:
+2
+exlayersize:Fe:1:2:
+1
+weight:Fe:0:
+1.0000e+00  1.1000e+00  1.2000e+00  1.3000e+00  1.4000e+00  1.5000e+00  
+1.6000e+00  1.7000e+00  1.8000e+00  1.9000e+00  2.4000e+00  2.5000e+00  
+weight:Fe:1:
+3.4000e+00  1.5230e+00
+bias:Fe:0:
+-1.5000e+00
+-4.4000e-01
+bias:Fe:1:
+1.01000e-03
+activationfunctions:Fe:0:
+tanh
+activationfunctions:Fe:1:
+linear
+exweight:Fe:0:0:
+3.0000e+00  3.1000e+00  3.3000e+00  3.4000e+00  
+5.0000e+00  4.1000e+00  -1.3000e+01  5.4000e+02  
+exweight:Fe:0:1:
+1.5000e+02  -6.4000e-01
+exbias:Fe:0:0:
+5.4421e+01
+1.0010e+00
+exbias:Fe:0:1:
+1.1120e-01
+exactivationfunctions:Fe:0:0:
+tanh
+exactivationfunctions:Fe:0:1:
+linear
+exweight:Fe:1:0:
+4.0000e+00  2.1000e+00  3.3000e+01  -3.4000e+00  
+1.0000e+02  1.1000e+00  -1.3000e+01  -5.1000e-01  
+exweight:Fe:1:1:
+1.2000e+01  4.6000e+00
+exbias:Fe:1:0:
+9.4210e+00
+1.0010e-01
+exbias:Fe:1:1:
+6.2381e+01
+exactivationfunctions:Fe:1:0:
+tanh
+exactivationfunctions:Fe:1:1:
+linear
+stateequationsperelement:Fe:
+1
+stateequations:Fe:
+eshift_0
+stateequationconstants:Fe:eshift_0:eshift:
+-3.578130
